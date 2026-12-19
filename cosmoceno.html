@@ -136,16 +136,17 @@ a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4p
 .page h1{font-size:clamp(1.8rem,4.6vw,2.9rem);font-weight:800;letter-spacing:-.02em;margin:.3rem 0 .8rem}
 .page .venue{color:var(--red);font-weight:700;font-size:.9rem;margin:0 0 .4rem}
 .page .by{font-style:italic;color:var(--muted);margin:0 0 1rem}
-.head{display:flex;gap:1.6rem;align-items:flex-start}
+.head{display:flex;gap:1.6rem;align-items:flex-start;margin-bottom:1.6rem}
 .page section{padding:2.2rem 0;border-top:1px solid var(--line)}
 .page h2{font-size:1.35rem;letter-spacing:-.01em}
 .facts{display:grid;grid-template-columns:max-content 1fr;gap:.5rem 1.4rem;margin:0}
 .facts dt{color:var(--muted)}.facts dd{margin:0}
+.cite,.facts dd{overflow-wrap:anywhere}
 .cite{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--red);border-radius:12px;padding:1rem 1.2rem;font-size:.92rem;margin:0}
 .rel{list-style:none;padding:0;margin:0}.rel li{padding:.7rem 0;border-top:1px solid var(--line)}.rel li:first-child{border-top:0}
 .rel a{text-decoration:none;font-weight:500}.rel a:hover{color:var(--red)}.rel small{display:block;color:var(--muted)}
-.cover-pg{max-width:260px;width:100%;border-radius:12px;box-shadow:0 22px 50px rgba(0,0,0,.35);display:block}
-@media(max-width:700px){.head{flex-direction:column}.facts{grid-template-columns:1fr;gap:.1rem}.facts dd{margin-bottom:.6rem}}
+.cover-pg{flex:none;width:260px;max-width:100%;height:auto;border-radius:12px;box-shadow:0 22px 50px rgba(0,0,0,.35);display:block}
+@media(max-width:700px){.head{flex-direction:column}.cover-pg{width:200px}.facts{grid-template-columns:1fr;gap:.1rem}.facts dd{margin-bottom:.6rem}}
 </style></head><body>
 <div class="wrap"><header class="top"><a class="logo" href="/">Existencia <b>Condenada</b></a>
 <nav><a href="/#sobre-mi">Sobre mí</a><a href="/#literatura">Literatura</a><a href="/#articulos">Artículos</a><a href="/#ponencias">Ponencias</a><a href="/#proximamente">Próximamente</a></nav></header></div>
